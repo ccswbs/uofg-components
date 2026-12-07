@@ -95,7 +95,7 @@
   --color-body-copy-link-on-dark: #1d93d7;
 
   /** Spacing **/
-  --spacing: 0.4rem; /* This rescales Tailwind's default spacing to work with root font size set to 62.5% */
+  --spacing: 0.4rem; /* This rescales Tailwind's default spacing to work with the root font size set to 62.5% */
 
   /** Font Size **/
   --text-xs: 1.2rem;
