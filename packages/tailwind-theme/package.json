@@ -1,6 +1,6 @@
 {
   "name": "@uoguelph/tailwind-theme",
-  "version": "1.1.0",
+  "version": "1.1.1-rc.0",
   "description": "A theme for Tailwind CSS which follows University of Guelph brand guidelines.",
   "license": "ISC",
   "main": "index.css",
@@ -13,6 +13,10 @@
   },
   "dependencies": {
     "tailwindcss": "^4.3.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ccswbs/uofg-components.git"
   },
   "gitHead": "1c8fe9f548ce181a1c5e7f824270a26523a25b4d"
 }
