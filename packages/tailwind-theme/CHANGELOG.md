@@ -1,5 +1,11 @@
 # @uoguelph/tailwind-theme
 
+## 1.1.1-rc.1
+
+### Patch Changes
+
+- 51fee54: Add repo info to package.json
+
 ## 1.1.1-rc.0
 
 ### Patch Changes

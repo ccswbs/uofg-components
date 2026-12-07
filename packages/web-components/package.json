@@ -28,7 +28,7 @@
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@tailwindcss/vite": "^4.3.4",
     "@types/node": "^26.6.6",
-    "@uoguelph/tailwind-theme": "1.1.1-rc.0",
+    "@uoguelph/tailwind-theme": "1.1.1-rc.1",
     "autoprefixer": "^10.6.2",
     "eslint": "^10.14.0",
     "eslint-plugin-svelte": "^3.24.0",
