@@ -1,5 +1,11 @@
 # @uoguelph/web-components
 
+## 2.2.1-rc.0
+
+### Patch Changes
+
+- 28a5d09: Make dummy changes to trigger trusted publisher connection
+
 ## 2.2.0
 
 ### Minor Changes
