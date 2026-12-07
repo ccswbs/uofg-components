@@ -27,7 +27,7 @@ export const guelph: HeaderData = {
     },
     {
       text: 'News',
-      href: 'https://news.uoguelph.ca/',
+      href: 'https://uoguelph.ca/news',
     },
     {
       text: 'Quick Links',
