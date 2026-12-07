@@ -1,5 +1,11 @@
 # @uoguelph/react-components
 
+## 1.11.1
+
+### Patch Changes
+
+- 28a5d09: Make dummy changes to trigger trusted publisher connection
+
 ## 1.11.1-rc.0
 
 ### Patch Changes
