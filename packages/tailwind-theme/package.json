@@ -14,5 +14,9 @@
   "dependencies": {
     "tailwindcss": "^4.3.4"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ccswbs/uofg-components.git"
+  },
   "gitHead": "1c8fe9f548ce181a1c5e7f824270a26523a25b4d"
 }
